@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Social Leading Triads"
+abstract: >-
+  Three-person social VR with programmable movement links: choose who moves
+  whom, with hand tracking, personalised avatars, in-VR touch panels, and a
+  PC monitor for the session operator.
+authors:
+  - family-names: Liu
+    given-names: Jiahao
+    affiliation: Cornell University
+    website: "https://jiahaoliu5.github.io/projects/"
+version: 1.0.0
+date-released: 2026-11-24
+repository-code: "https://github.com/JiahaoLiu5/social-leading-triads"
+license: MIT
+keywords:
+  - virtual reality
+  - social VR
+  - avatars
+  - hand tracking
+  - Unity
+  - human-computer interaction

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1014181994134416596
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1418781980461501685}
+  - component: {fileID: 2445147962999729659}
+  m_Layer: 0
+  m_Name: Scene Canvas Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1418781980461501685
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1014181994134416596}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.000484, y: 0.8846518, z: -0.9752294}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2445147962999729659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1014181994134416596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f7f3832a97d6f24cb62e5b572b1b982, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetPlayerName: Extension VR Player Transparent Controller(Clone)
+  distanceThreshold: 0.05
+  checkpoints:
+  - targetPosition: {x: 8, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    hideOthers: 1
+  - targetPosition: {x: 11, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    hideOthers: 1
+  - targetPosition: {x: 13, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    hideOthers: 1
+  - targetPosition: {x: 14, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    - {fileID: 0}
+    hideOthers: 1
+  - targetPosition: {x: 15, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    hideOthers: 1
+  - targetPosition: {x: 18, y: 0, z: 0}
+    canvasesToShow:
+    - {fileID: 0}
+    hideOthers: 1

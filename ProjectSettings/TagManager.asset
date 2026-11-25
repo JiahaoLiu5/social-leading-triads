@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - LeaderTag
+  - FollowerTag
+  - ObserverTag
+  - LeftHandF
+  - RightHandF
+  - LeftHandL
+  - RightHandL
+  - LeftHandO
+  - RightHandO
+  - LeftIndexL
+  - RightIndexL
+  - LeftIndexF
+  - RightIndexF
+  - LeftIndexO
+  - RightIndexO
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - HiddenMesh
+  - Water
+  - UI
+  - Hide For Mirror
+  - IgnoreIK
+  - 
+  - 
+  - Character
+  - MirroredCharacter
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

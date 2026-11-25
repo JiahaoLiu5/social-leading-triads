@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/SocialLeadingTriad/Demo/DesktopDemo.unity
+    guid: a77ed666402ef104c9712b7e4475900f
+  - enabled: 0
+    path: Assets/SocialLeadingTriad/Scenes/User_Leader.unity
+    guid: e2df28c2f2e586f4795f37359636aea5
+  - enabled: 0
+    path: Assets/SocialLeadingTriad/Scenes/User_Follower.unity
+    guid: 8b2e158e8ddc7e4459836a0274e6aa7d
+  - enabled: 0
+    path: Assets/SocialLeadingTriad/Scenes/User_Observer.unity
+    guid: 48cc7dc92fe3ea9428fa9ad9d434c790
+  - enabled: 0
+    path: Assets/SocialLeadingTriad/Scenes/Monitor.unity
+    guid: 7353e9ffdc49d8b41a488fd892c0666e
+  m_configObjects:
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 19ae6a0d2485c934fb017008b8911370, type: 2}
