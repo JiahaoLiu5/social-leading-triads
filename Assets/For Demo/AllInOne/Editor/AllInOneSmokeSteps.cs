@@ -28,7 +28,8 @@ namespace SocialLeading.AllInOne.Editor
         private const string AnswerFolder = "AllInOneSmokeAnswers";
 
         /// <summary>Messages of a machine without headset and microphone.</summary>
-        private static readonly string[] Expected = { "XR", "OpenXR", "Failed to connect to default microphone device" };
+        // "Cancelling DisplayDialog": in batch mode Unity closes dialogs of packages, such as Normcore's update notice in a fresh clone, and logs it as an error.
+        private static readonly string[] Expected = { "XR", "OpenXR", "Failed to connect to default microphone device", "Cancelling DisplayDialog" };
 
         /// <summary>Anything that looks like a key must not appear in results or messages.</summary>
         private static readonly Regex KeyShape = new Regex("[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|sk-[A-Za-z0-9]{16}");
