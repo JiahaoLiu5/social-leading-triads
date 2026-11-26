@@ -78,3 +78,6 @@ shot.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Written by Unity on this machine
+.vsconfig

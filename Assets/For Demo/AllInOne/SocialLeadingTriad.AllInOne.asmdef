@@ -1,0 +1,25 @@
+{
+    "name": "SocialLeadingTriad.AllInOne",
+    "rootNamespace": "SocialLeading.AllInOne",
+    "references": [
+        "SocialLeadingTriad.Demo",
+        "DemoKit",
+        "Normal.Realtime.Shared",
+        "Unity.Animation.Rigging",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Hands",
+        "Unity.XR.Interaction.Toolkit",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

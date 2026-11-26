@@ -1,0 +1,183 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1cd537c49c4ede4d844f78254bc5369, type: 3}
+  m_Name: AvatarCatalog
+  m_EditorClassIdentifier: 
+  items:
+  - id: Female_1-1
+    resourcePath: AllInOne/Avatars/Female_1-1
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: ea2fa52ab0d1b9346b5376d2b849bc5f, type: 3}
+  - id: Female_1-6
+    resourcePath: AllInOne/Avatars/Female_1-6
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 40254bdc03cad964b9be2ce10761c373, type: 3}
+  - id: Female_1-7
+    resourcePath: AllInOne/Avatars/Female_1-7
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 6c095f4d9f8cce041a93b8603d9d8d44, type: 3}
+  - id: Female_2-2
+    resourcePath: AllInOne/Avatars/Female_2-2
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: f23ab26bacc049849a5d909524d7f6f9, type: 3}
+  - id: Female_2-4
+    resourcePath: AllInOne/Avatars/Female_2-4
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: d8f8126e6e983c84ea9671af43566da4, type: 3}
+  - id: Female_2-6
+    resourcePath: AllInOne/Avatars/Female_2-6
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 2b0c305613dd6ac4ca82cd890a515600, type: 3}
+  - id: Female_3-2
+    resourcePath: AllInOne/Avatars/Female_3-2
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: a17e922d8fb35734eb33cb760a3addaf, type: 3}
+  - id: Female_3-3
+    resourcePath: AllInOne/Avatars/Female_3-3
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: df06d7a4b7b56c4448db0b0b69e6de76, type: 3}
+  - id: Female_3-5
+    resourcePath: AllInOne/Avatars/Female_3-5
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 71815da213a3ab446bbe860d0445a24f, type: 3}
+  - id: Female_4-4
+    resourcePath: AllInOne/Avatars/Female_4-4
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: e49a8b7cbf364204f90af4457b7c574a, type: 3}
+  - id: Female_4-6
+    resourcePath: AllInOne/Avatars/Female_4-6
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: f0f0314ce9644084b8cd32c17b0f96ef, type: 3}
+  - id: Female_4-M1
+    resourcePath: AllInOne/Avatars/Female_4-M1
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 08f59b6ffa991ca4ba70e0cd02665143, type: 3}
+  - id: Female_5-1
+    resourcePath: AllInOne/Avatars/Female_5-1
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: f395181e3727d744290969a4d2519b7d, type: 3}
+  - id: Female_5-2
+    resourcePath: AllInOne/Avatars/Female_5-2
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 27aaab0419767a9468f39fc392b45f50, type: 3}
+  - id: Female_5-5
+    resourcePath: AllInOne/Avatars/Female_5-5
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 54c3574e195fc764e82d4d37642ef930, type: 3}
+  - id: Female_6-2
+    resourcePath: AllInOne/Avatars/Female_6-2
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 418b55f0e67f55b48b7090e9404c7e3d, type: 3}
+  - id: Female_6-6
+    resourcePath: AllInOne/Avatars/Female_6-6
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 47a8c0a243a5a894882c18e4fe70abdf, type: 3}
+  - id: Female_6-7
+    resourcePath: AllInOne/Avatars/Female_6-7
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 0984896c8afba29499a5b843e99bbef9, type: 3}
+  - id: Female_7-1
+    resourcePath: AllInOne/Avatars/Female_7-1
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 7d90ee2b7c241c2458c0334ce67e8984, type: 3}
+  - id: Female_7-2
+    resourcePath: AllInOne/Avatars/Female_7-2
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: a30c13b756526a64fb5de8dab982be25, type: 3}
+  - id: Female_7-7
+    resourcePath: AllInOne/Avatars/Female_7-7
+    masculine: 0
+    thumbnail: {fileID: 2800000, guid: 3f80179626226e94ab648181c0131aa8, type: 3}
+  - id: Male_1-1
+    resourcePath: AllInOne/Avatars/Male_1-1
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 9ca39f7df5415b443bdaf1feeac10334, type: 3}
+  - id: Male_1-2
+    resourcePath: AllInOne/Avatars/Male_1-2
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 5be3504e4a36c5f4abac4e260bbe9f26, type: 3}
+  - id: Male_1-3
+    resourcePath: AllInOne/Avatars/Male_1-3
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 09e10721f5fc9b443bb72f0f47fa243f, type: 3}
+  - id: Male_2-2
+    resourcePath: AllInOne/Avatars/Male_2-2
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: dd9a03be0e96fa9438f1a2fa50e129c3, type: 3}
+  - id: Male_2-4
+    resourcePath: AllInOne/Avatars/Male_2-4
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 06603bdb9057cd5488f218bceb724d54, type: 3}
+  - id: Male_2-5
+    resourcePath: AllInOne/Avatars/Male_2-5
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 0d77f79c51dc4f74c8788bd8fbe96d54, type: 3}
+  - id: Male_3-3
+    resourcePath: AllInOne/Avatars/Male_3-3
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: fba47c75a51c4c94aa95546619f2ec29, type: 3}
+  - id: Male_3-6
+    resourcePath: AllInOne/Avatars/Male_3-6
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: af39e83f0ea68314b803804c1e2a264f, type: 3}
+  - id: Male_3-7
+    resourcePath: AllInOne/Avatars/Male_3-7
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 8dde36cceb35a3f409d45cdfc5dfbb31, type: 3}
+  - id: Male_4-2
+    resourcePath: AllInOne/Avatars/Male_4-2
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: cb08910b593f58340a1ffa4d51169c31, type: 3}
+  - id: Male_4-4
+    resourcePath: AllInOne/Avatars/Male_4-4
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 648f232c2fabbc84eb27b0bcfedb1df3, type: 3}
+  - id: Male_4-5
+    resourcePath: AllInOne/Avatars/Male_4-5
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: ec6d1670fb3ad5b47a0b17ce393f8a4e, type: 3}
+  - id: Male_5-1
+    resourcePath: AllInOne/Avatars/Male_5-1
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 7ba2f15993b438f40b07e4a7f08fb26f, type: 3}
+  - id: Male_5-5
+    resourcePath: AllInOne/Avatars/Male_5-5
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 8ede7d8cd5726ae42b6811aefb4fc71d, type: 3}
+  - id: Male_5-6
+    resourcePath: AllInOne/Avatars/Male_5-6
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: bd9d1e4850c66ac47af9c9e64e70ca65, type: 3}
+  - id: Male_6-3
+    resourcePath: AllInOne/Avatars/Male_6-3
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 2e213632dfc59814eacd4d7a7c3a853c, type: 3}
+  - id: Male_6-5
+    resourcePath: AllInOne/Avatars/Male_6-5
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 51619199c0d24814a8951f1495431083, type: 3}
+  - id: Male_6-6
+    resourcePath: AllInOne/Avatars/Male_6-6
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 695e6875c9bb6d64f8510a37870a92b4, type: 3}
+  - id: Male_7-2
+    resourcePath: AllInOne/Avatars/Male_7-2
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: e33b5b5abdf7cf44182a0ed9edb4fdd4, type: 3}
+  - id: Male_7-4
+    resourcePath: AllInOne/Avatars/Male_7-4
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 23933512b052d04498bb3872fe6001a2, type: 3}
+  - id: Male_7-7
+    resourcePath: AllInOne/Avatars/Male_7-7
+    masculine: 1
+    thumbnail: {fileID: 2800000, guid: 2a5698c3533b8f34cb2ec057062b2e59, type: 3}

@@ -4,15 +4,15 @@ type: software
 title: "Social Leading Triads"
 abstract: >-
   Three-person social VR with programmable movement links: choose who moves
-  whom, with hand tracking, personalised avatars, in-VR touch panels, and a
-  PC monitor for the session operator.
+  whom, with hand tracking, personalised avatars, in-VR panels, and an
+  operator client for guided sessions.
 authors:
   - family-names: Liu
     given-names: Jiahao
     affiliation: Cornell University
     website: "https://jiahaoliu5.github.io/projects/"
-version: 1.0.0
-date-released: 2026-11-24
+version: 1.1.0
+date-released: 2026-11-25
 repository-code: "https://github.com/JiahaoLiu5/social-leading-triads"
 license: MIT
 keywords:

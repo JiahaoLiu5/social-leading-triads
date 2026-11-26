@@ -1,0 +1,594 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97b5ad83d0ed8c348a9ab67481b13e21, type: 3}
+  m_Name: StudyScript
+  m_EditorClassIdentifier: 
+  steps:
+  - id: step01
+    title: Say hi
+    clip: {fileID: 8300000, guid: 7369045586039834e9d6d7fe2612470b, type: 3}
+    captions:
+    - start: 0
+      text: Welcome to the social chatting room.
+    - start: 2.6
+      text: In front of you, you can see your two partners.
+    - start: 5.8
+      text: Please wave and say hi to your partners.
+    userHint: Wave and say hi to your partners.
+    readyHint: 
+    boards: 0
+    window: 8
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step02
+    title: Shake hands
+    clip: {fileID: 8300000, guid: df28bf205e999bd4eaf607380d9985d1, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.4
+      text: Please come closer to the center and shake hands with your partners.
+    userHint: Step to the centre and shake hands with both partners.
+    readyHint: 
+    boards: 0
+    window: 15
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step03
+    title: High five
+    clip: {fileID: 8300000, guid: 9f4114ae3ccb8954da5c29bfbf59f171, type: 3}
+    captions:
+    - start: 0
+      text: Excellent!
+    - start: 1.7
+      text: Today, you will be completing several interaction tasks with your partners.
+    - start: 6.7
+      text: Please high-five with your partners to mark the beginning of today's
+        journey.
+    userHint: High-five your partners.
+    readyHint: 
+    boards: 0
+    window: 10
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step04
+    title: Introductions
+    clip: {fileID: 8300000, guid: bfcfddf3300f99240b03166350d2d69c, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.4
+      text: Now, please do a brief self-introduction to your partners and try to
+        remember each other's name.
+    - start: 8.2
+      text: Whoever of you can start first.
+    userHint: Introduce yourselves.
+    readyHint: Introduce yourselves. Press Ready when everybody has spoken.
+    boards: 0
+    window: 60
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 10
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 45
+    mirrorsForced: 0
+  - id: step05
+    title: Warm-up
+    clip: {fileID: 8300000, guid: 046cc325724204343ab742c8ed715b22, type: 3}
+    captions:
+    - start: 0
+      text: Fantastic!
+    - start: 1.9
+      text: Now, let's begin with some warm-up activities.
+    - start: 5.5
+      text: As you can see, each of you are facing a mirror in front of you.
+    - start: 9.8
+      text: Please perform the following movements.
+    - start: 12.7
+      text: Tilt and nod your head.
+    - start: 17
+      text: Raise your left hand above your head, and then lower it down.
+    - start: 23.7
+      text: Raise your right hand above your head, and then lower it down.
+    - start: 30.5
+      text: Raise your two hands above your head, and then lower them down.
+    - start: 37.5
+      text: Put your two hands in front of you.
+    - start: 40
+      text: Close your hands into fists and then open them up.
+    userHint: Follow the voice in front of your mirror.
+    readyHint: 
+    boards: 0
+    window: 4
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 1
+  - id: step06
+    title: Free movement
+    clip: {fileID: 8300000, guid: c10b8f4e689a03d4584ace6d71470477, type: 3}
+    captions:
+    - start: 0
+      text: Excellent!
+    - start: 1.6
+      text: Now for the next 15 seconds.
+    - start: 4.5
+      text: Please relax and you can perform any movements you want to
+    - start: 7.6801004
+      text: familiarize with yourself, your partner, and the environment.
+    userHint: Move as you like.
+    readyHint: 
+    boards: 0
+    window: 15
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Move
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 1
+  - id: step07
+    title: Brainstorm topic
+    clip: {fileID: 8300000, guid: a0d11e7b2ca770f4c95764f84db6f395, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.4
+      text: Next, you will be doing a collaborative brainstorming to generate ideas
+        given the topic.
+    - start: 7.2
+      text: In what ways has social media transformed modern life?
+    - start: 11.8
+      text: Specifically, based on your personal understandings and experiences,
+        you are encouraged to propose
+    - start: 17.453102
+      text: and contribute as many ideas as possible, given the major benefits and
+        drawbacks of social media.
+    userHint: The board comes next.
+    readyHint: 
+    boards: 0
+    window: 2
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step08
+    title: Read and think
+    clip: {fileID: 8300000, guid: 24f8f5c6fdbc98a4d8e15f0ac29d3af6, type: 3}
+    captions:
+    - start: 0
+      text: Now, you can see the instruction board in front of you providing some
+        cues and prompts.
+    - start: 5.5
+      text: You now have one minute to think about your ideas and points before we
+        start.
+    userHint: Read the board.
+    readyHint: Read the board. Press Ready when you are done.
+    boards: 1
+    window: 60
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 10
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Think
+    countdownGroup: 0
+    partnerDoneDelay: 8
+    mirrorsForced: 0
+  - id: step09
+    title: Brainstorm
+    clip: {fileID: 8300000, guid: ca80f4ae7a0574e4495e3c1d7c6fc6ee, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.4
+      text: For the next 6 minutes, feel free to contribute your ideas and points
+        to the topic.
+    - start: 7.7
+      text: You can start now.
+    userHint: Share your ideas.
+    readyHint: Share your ideas. Press Ready to finish early.
+    boards: 0
+    window: 360
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 30
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Discuss
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step10
+    title: Debate topic
+    clip: {fileID: 8300000, guid: cda55d557eb50b9499b5307d48a0c468, type: 3}
+    captions:
+    - start: 0
+      text: Fantastic!
+    - start: 1.7
+      text: Thanks for your great performance, and please give yourself a
+    - start: 5.551515
+      text: round of applause for completing the collaborative brainstorming task.
+    - start: 9.9
+      text: Next, we will expand on the topic, and you will have a triadic debate
+        with your partners.
+    - start: 15.6
+      text: The topic is about the impact of heavy social media use on teenagers'
+        mental health,
+    - start: 20.919828
+      text: and each of you will be assigned to represent one of three distinct perspectives,
+    - start: 26.051897
+      text: arguing for who holds the primary responsibility for this crisis.
+    userHint: The board comes next.
+    readyHint: 
+    boards: 0
+    window: 2
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step11
+    title: Prepare debate
+    clip: {fileID: 8300000, guid: 06b9ee92f7fc2c04ab9d3a234ab70791, type: 3}
+    captions:
+    - start: 0
+      text: Now, you can see the background information and all the
+    - start: 3.6145453
+      text: three distinct perspectives on the instruction boards.
+    - start: 7.1
+      text: The perspective that you will be debating for is shown to you in bold.
+    - start: 11.1
+      text: You will now have one minute to think of your argument
+    - start: 14.817593
+      text: and supporting evidence before we come to the debate.
+    - start: 18.4
+      text: Remember, your goal is to convince your partners that your
+    - start: 21.401133
+      text: party holds the most important responsibility for the crisis.
+    userHint: Your view is in bold.
+    readyHint: Your view is in bold. Press Ready when you are done.
+    boards: 2
+    window: 60
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 10
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Think
+    countdownGroup: 0
+    partnerDoneDelay: 8
+    mirrorsForced: 0
+  - id: step12
+    title: Debate
+    clip: {fileID: 8300000, guid: d35d0aa9db3470a4ab0bb25c31ed89fc, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.3
+      text: For the next six minutes, please propose your point
+    - start: 4.4886794
+      text: of view as well as addressing your partners' opinions.
+    - start: 7.8
+      text: You can start the debate now.
+    userHint: Argue for your view.
+    readyHint: Argue for your view. Press Ready to finish early.
+    boards: 0
+    window: 360
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 30
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Debate
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step13
+    title: 'Survey: yourself'
+    clip: {fileID: 8300000, guid: 6a93102cf44355a41913054fa4bd5ce9, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.3
+      text: Thanks for the exciting debate!
+    - start: 3.9
+      text: Now, please come to the front of your instruction board and complete
+        the survey.
+    - start: 9
+      text: Please click confirm and then raise your left hand once you finish.
+    userHint: Touch an answer in every line, then Confirm. Unsent answers are dropped.
+    readyHint: 
+    boards: 8
+    window: 180
+    windowIncludesClip: 0
+    rule: 1
+    minHold: 0
+    done: 1
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 8
+    mirrorsForced: 0
+  - id: step14
+    title: 'Survey: partners'
+    clip: {fileID: 8300000, guid: 0b4d51c172099b84ab99d52f9bb0c4bc, type: 3}
+    captions:
+    - start: 0
+      text: Excellent!
+    - start: 1.6
+      text: Please continue to complete the second part of the survey.
+    - start: 5.4
+      text: Please raise your left hand once you finish.
+    userHint: Answer both panels and press Confirm on each. Unsent answers are dropped.
+    readyHint: 
+    boards: 48
+    window: 240
+    windowIncludesClip: 0
+    rule: 1
+    minHold: 0
+    done: 1
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 10
+    mirrorsForced: 0
+  - id: step15
+    title: 'Survey: relations'
+    clip: {fileID: 8300000, guid: 9cb7e78f3f20b3147a95cf9326cbb663, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.3
+      text: Here is the last part of the survey.
+    - start: 4.1
+      text: Please raise your left hand once you finish.
+    userHint: Touch an answer in every line, then Confirm. Unsent answers are dropped.
+    readyHint: 
+    boards: 64
+    window: 120
+    windowIncludesClip: 0
+    rule: 1
+    minHold: 0
+    done: 1
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 8
+    mirrorsForced: 0
+  - id: step16
+    title: Break
+    clip: {fileID: 8300000, guid: f97f870a8faa56d4184cf38baddb7ff1, type: 3}
+    captions:
+    - start: 0
+      text: Awesome!
+    - start: 1.5
+      text: Now, feel free to take a 10-second break before we come to our final
+        task.
+    - start: 7.4
+      text: Simply relax, move around, and stretch your body.
+    userHint: Relax, move around, and stretch.
+    readyHint: 
+    boards: 0
+    window: 10
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Break
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step17
+    title: Negotiation rules
+    clip: {fileID: 8300000, guid: c14b9ce886d1f5241bc309b25e70f901, type: 3}
+    captions:
+    - start: 0
+      text: Now we come to our final task, which is a role-playing negotiation task.
+    - start: 5.9
+      text: Imagine you are going through an acquisition negotiation of the social
+        media platform, Twitter.
+    - start: 11.8
+      text: Each of you will be assigned to one of the three
+    - start: 14.904951
+      text: roles among the seller, the buyer, and the mediator.
+    - start: 18.2
+      text: The seller aims to sell Twitter at a high price,
+    - start: 21.2625
+      text: while the buyer attempts to purchase it at a low price.
+    - start: 24.7
+      text: The mediator facilitates communication and assists the
+    - start: 28.20862
+      text: seller and buyer in reaching a consensus or mutual agreement.
+    - start: 32.1
+      text: You will know your role from the instruction board soon,
+    - start: 35.486954
+      text: and you will be given one minute to understand your goals and plan your
+        strategy.
+    - start: 40.3
+      text: Then, you will have five minutes for negotiation to see if you can reach
+        a consensus on the price.
+    - start: 46.4
+      text: Are you ready now?
+    userHint: Listen to the rules.
+    readyHint: Listen to the rules. Press Ready when you are ready.
+    boards: 0
+    window: 10
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 1
+    mirrorsForced: 0
+  - id: step18
+    title: Read your role
+    clip: {fileID: 8300000, guid: 032821d81ae2a1b4cbc6670f9baafacf, type: 3}
+    captions:
+    - start: 0
+      text: Excellent!
+    - start: 1.6
+      text: Please check your instruction board for your role.
+    - start: 4.8
+      text: Now, you will have one minute for preparation.
+    userHint: Your role and price are on the board.
+    readyHint: Your role and price are on the board. Press Ready when you are done.
+    boards: 4
+    window: 60
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 10
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: Think
+    countdownGroup: 0
+    partnerDoneDelay: 8
+    mirrorsForced: 0
+  - id: step19
+    title: Negotiation
+    clip: {fileID: 8300000, guid: 8d92b53e6db7c0e458642e3ee0cd4134, type: 3}
+    captions:
+    - start: 0
+      text: Great!
+    - start: 1.3
+      text: You can start the five-minute negotiation now.
+    - start: 4.8
+      text: We will remind you when there is one minute left.
+    - start: 8
+      text: And we will ask whether you reach a consensus at the end.
+    userHint: Find a price.
+    readyHint: Find a price. Press Ready to finish early.
+    boards: 0
+    window: 240
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 30
+    done: 0
+    earlyFinishTarget: 21
+    countdownLabel: Negotiate
+    countdownGroup: 1
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step20
+    title: Last minute
+    clip: {fileID: 8300000, guid: b5ecb461a97ada04484ae9825ad0eaf0, type: 3}
+    captions:
+    - start: 0
+      text: One minute left.
+    userHint: Find a price.
+    readyHint: Find a price. Press Ready to finish early.
+    boards: 0
+    window: 60
+    windowIncludesClip: 1
+    rule: 2
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 21
+    countdownLabel: Negotiate
+    countdownGroup: 1
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  - id: step21
+    title: Vote
+    clip: {fileID: 8300000, guid: 14a22b6a2239c23498090cbb4c9b2029, type: 3}
+    captions:
+    - start: 0
+      text: Time's up.
+    - start: 1.3
+      text: Please wrap up the negotiation and decide whether you have reached a
+        consensus on the price.
+    - start: 7
+      text: If you have, please raise your left hand.
+    - start: 10.2
+      text: If you haven't, please raise your right hand.
+    userHint: 'Left hand: agreement. Right hand: no agreement.'
+    readyHint: 
+    boards: 0
+    window: 10
+    windowIncludesClip: 0
+    rule: 2
+    minHold: 0
+    done: 2
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: 2
+    mirrorsForced: 0
+  - id: step22
+    title: Goodbye
+    clip: {fileID: 8300000, guid: a66001ffb76301447a002c507a5517d8, type: 3}
+    captions:
+    - start: 0
+      text: Congratulations and that's the end of the VR session.
+    - start: 3.7
+      text: We have a short survey for you, and please follow the guide of our experimenter.
+    - start: 8.7
+      text: Thank you.
+    userHint: Thank you.
+    readyHint: 
+    boards: 0
+    window: 5
+    windowIncludesClip: 0
+    rule: 0
+    minHold: 0
+    done: 0
+    earlyFinishTarget: 0
+    countdownLabel: 
+    countdownGroup: 0
+    partnerDoneDelay: -1
+    mirrorsForced: 0
+  quickScale: 0.1
+  quickMin: 4
+  quickCap: 12

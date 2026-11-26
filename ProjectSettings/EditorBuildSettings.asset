@@ -6,19 +6,34 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/SocialLeadingTriad/Demo/DesktopDemo.unity
+    path: Assets/For Demo/Scenes/AllInOne.unity
+    guid: fc67b8e86414844429250e33d528b382
+  - enabled: 0
+    path: Assets/For Demo/Scenes/DesktopDemo.unity
     guid: a77ed666402ef104c9712b7e4475900f
   - enabled: 0
-    path: Assets/SocialLeadingTriad/Scenes/User_Leader.unity
-    guid: e2df28c2f2e586f4795f37359636aea5
+    path: Assets/For Demo/Scenes/Monitor.unity
+    guid: 822fe198249ff706935b053496584d57
   - enabled: 0
-    path: Assets/SocialLeadingTriad/Scenes/User_Follower.unity
+    path: Assets/For Demo/Scenes/User_Follower.unity
+    guid: 534f2561aa7fbd49469979c6cb556903
+  - enabled: 0
+    path: Assets/For Demo/Scenes/User_Leader.unity
+    guid: fce042bb3f38530a77427dfa9a2313fd
+  - enabled: 0
+    path: Assets/For Demo/Scenes/User_Observer.unity
+    guid: f83cae57a300f037edb82499217004e3
+  - enabled: 0
+    path: Assets/For Study/Scenes/Extension/Final Scenes/F.unity
     guid: 8b2e158e8ddc7e4459836a0274e6aa7d
   - enabled: 0
-    path: Assets/SocialLeadingTriad/Scenes/User_Observer.unity
+    path: Assets/For Study/Scenes/Extension/Final Scenes/L.unity
+    guid: e2df28c2f2e586f4795f37359636aea5
+  - enabled: 0
+    path: Assets/For Study/Scenes/Extension/Final Scenes/O.unity
     guid: 48cc7dc92fe3ea9428fa9ad9d434c790
   - enabled: 0
-    path: Assets/SocialLeadingTriad/Scenes/Monitor.unity
+    path: Assets/For Study/Scenes/Extension/NewEnv/HexagonEnvScene.unity
     guid: 7353e9ffdc49d8b41a488fd892c0666e
   m_configObjects:
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 19ae6a0d2485c934fb017008b8911370, type: 2}

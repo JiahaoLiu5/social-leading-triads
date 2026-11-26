@@ -1,0 +1,28 @@
+{
+    "name": "SocialLeadingTriad.AllInOne.Editor",
+    "rootNamespace": "SocialLeading.AllInOne.Editor",
+    "references": [
+        "SocialLeadingTriad.AllInOne",
+        "SocialLeadingTriad.Demo",
+        "DemoKit",
+        "Normal.Realtime.Shared",
+        "Unity.Animation.Rigging",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Hands",
+        "Unity.XR.Interaction.Toolkit",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
