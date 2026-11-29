@@ -114,21 +114,9 @@ For a first look, or to work on the project without a headset. No headset, netwo
 
 ## How it works
 
-All vectors are local to each avatar's own root, which stands at its seat. `a` is the linked avatar, `s` its source, `*` the displayed pose, `r` the share, and `Yaw` the turn around the vertical axis from the source's heading to the linked avatar's heading.
+The Social Leading Triads project aims to introduce the movement modulation system into a triadic social VR scenario. There are three different roles in the system: the Follower, the Leader, and the Observer. "One link" is the default topology for how movements are being modulated. In this situation, Leader has full control over their body and can slightly lead the Follower's movements (gesture). Follower only has partial control over their body, and a small part of their movement (default modulation ratio r = 0.3) are led by the Leader. Observer has full control over their body, and is neither leading or being led by others, which acts as a movement independent node but can also see how the modulation applies to the other two roles.
 
-```text
-own     = hand_a - head_a
-partner = Yaw * (LowPass(hand_s) - head_s)              optionally mirrored left to right first
-
-hands, blend           hand* = head* + Lerp(own, partner, r * axisRatio)          per axis
-hands, superimpose     hand* = head* + own + sum over frames of r * Yaw * change of (hand_s - head_s)
-position, superimpose  head*.xz = head_a.xz + r * (head_s(t) - head_s(t0)).xz       t0: start of the link
-position, blend        head*.xz = Lerp(head_a.xz, head_s.xz, r)
-
-LowPass: x += (target - x) * (1 - exp(-dt / tau))
-```
-
-Defaults: `r` 0.3, `axisRatio` (1, 1, 1), `tau` 0.2 s, position channel off. Rotations and head height always stay the user's own. A link reads the source's raw tracked pose and never its displayed pose, so chains and rings cannot feed back into themselves.
+Besides the default topology, we also extend to incorporate more movement modulation ways, such as "Broadcast", "Chain", and "Ring". These provide greater potential for users that would like to explore how other scenarios look like. Below shows a clear explanation for these topology in the Social Leading Triads system.
 
 | Topology | Leader moved by | Follower moved by | Observer moved by |
 | --- | --- | --- | --- |
@@ -137,7 +125,7 @@ Defaults: `r` 0.3, `axisRatio` (1, 1, 1), `tau` 0.2 s, position channel off. Rot
 | Chain | nobody | Leader | Follower |
 | Ring | Observer | Leader | Follower |
 
-Only raw poses, finger joints, voice, and a few values travel over the network: avatar, role, and ready state of each person, and the shared session with its link settings. Every client computes the links locally. In the All-in-One scene a share moves to a new value over 0.7 s, and a change of wiring (another source, mode, hand, or mirroring) first ramps the share down to 0, so hands do not jump. Update order, networking, and the maths per component: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 
 ## Scenes
 
@@ -220,22 +208,9 @@ docs/                        all-in-one, architecture, components, VR setup, rec
 
 Solo mode sends nothing. In an online room, Normcore's servers carry head and hand poses, finger joints, avatar number, role, ready state, device type, and the voice of everybody whose microphone is open. Read Normcore's terms and tell everybody who joins. Questionnaire answers are written as CSV files on the device that answered and are never sent; the menu shows the folder and deletes them. An operator can record everybody's movement to the operator's own device; this is off by default, and everybody in the room is told while it runs. The role scenes write movement and view-angle logs on the monitor PC and panel answers on the headsets. Treat all these files as personal data.
 
-## Known limits
-
-- **Testing.** All checks were made on one Windows PC. The automated test of the All-in-One scene (more than 950 checks, offline, with simulated partners) passes in the Unity Editor. Networked runs used two to four Windows players at a time on the same PC, in rooms of the real Normcore service: shared steps and start times, late joiners, taken seats, avatar changes, a lost and restored connection, and an operator. The Windows player was built and started; the APK (136 MB) was built but not installed. **Nothing of the All-in-One was run on a headset for this release**: tracking, hand tracking, pinch and poke, the menu gesture, readability, comfort, frame rate, and memory on a Quest are unverified. **Voice between people was not heard**: the tests kept the microphones closed.
-- The role scenes and `Monitor` were not run again on headsets or in a networked session after the folders were moved. `DesktopDemo` was played.
-- Taking a seat puts the user's eyes at 1.6 m, the height the avatars are made for.
-- The position channel moves the viewpoint of the person who is moved. Start with a low share.
-- Simulated partners move but do not talk. The gestures chosen for them in free play apply only on the client where they were chosen.
-- Every build contains all `Resources` folders: the 42 avatars (loaded only when worn) and the prefabs of the original scenes in `Assets/For Study/Resources`, which bring in about 54 MB.
-- The mirrors are fixed cameras. In a Quest build they take turns to save time.
-- In the role scenes, links and avatars are stored in prefabs and are not networked, only the Follower prefab carries the modulators, and rendered arms are one frame behind.
-- The included avatar models have no blink blendshapes.
-- OpenXR 1.9.1 does not list Quest 3 as a target device. See [docs/VR_SETUP.md](docs/VR_SETUP.md#quest-3).
-
 ## Credits
 
-System design and lead development: Jiahao Liu. Code contributions: Zewuzi Meng (session controller, hexagon room), Stella Dong (hand-skeleton driver), and other members of the Virtual Embodiment Lab, Cornell University, directed by Andrea Stevenson Won. More projects: <https://jiahaoliu5.github.io/projects/>.
+System design and lead development: Jiahao Liu. Code contributions: Zewuzi Meng (session controller, hexagon room), and other members of the Virtual Embodiment Lab, Cornell University, directed by Andrea Stevenson Won. More projects: <https://jiahaoliu5.github.io/projects/>.
 
 ## Licence and third-party assets
 
@@ -254,3 +229,4 @@ Use the **Cite this repository** button on GitHub ([CITATION.cff](CITATION.cff))
   url = {https://github.com/JiahaoLiu5/social-leading-triads}
 }
 ```
+
