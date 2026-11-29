@@ -49,32 +49,68 @@ Flow, panels, rights, session data, builds, and tests: [docs/ALL_IN_ONE.md](docs
 
 ## Quick start
 
-### On a desktop, without a headset
+Social Leading Triads is made for headsets: three people each wear a Meta Quest, use their tracked hands, and meet in one room. Play it from the Unity Editor over Link, or build the All-in-One app onto the headsets. A desktop mode without a headset is optional, for a first look and for development.
 
-1. Install **Unity 2022.3.15f1** with Unity Hub (Installs > Install Editor > Archive).
+### 1. Get the project
+
+1. Install **Unity 2022.3.15f1** (Unity Hub > Installs > Install Editor > Archive). For builds onto a headset, add **Android Build Support** with OpenJDK and the Android SDK and NDK tools.
 2. `git clone https://github.com/JiahaoLiu5/social-leading-triads.git` (about 190 MB of files).
 3. In Unity Hub choose **Add project from disk**, select the folder, and open it. Unity downloads the packages on the first open, so stay online. If a Normcore window appears, close it.
-4. Open `Assets/For Demo/Scenes/AllInOne.unity` and press **Play**. Without a headset the Console may show OpenXR messages; after a few seconds the scene continues on the desktop.
-5. Go through the start panel with the mouse: on the page **Role** choose Follower, on the last page press **Start solo**. No headset, network, or account is needed.
-6. Press **Tab** for the menu and set the simulated Leader to **Raise**. Press **V** to see yourself from behind: your idle hands rise part of the way with the Leader's. **F1** to **F5** switch the topology and **L** opens the link panel; the key list on the screen shows the rest (**H** hides it).
 
-`Assets/For Demo/Scenes/DesktopDemo.unity` is a smaller demo of the links alone: three simulated users and a topology panel (keys 1 to 5).
+### 2. Add a Normcore key for rooms with other people
 
-### In VR
+Online rooms run through [Normcore](https://normcore.io). Solo mode, with two simulated partners, needs no key and no network; then you can skip this step.
 
-1. Install Android Build Support for 2022.3.15f1, then **File > Build Settings > Android > Switch Platform**. OpenXR with Meta Quest Support and hand tracking is already set up.
-2. Run **Social Leading > All-in-One > Build Android APK**, then `adb install -r Builds/Android/TriadAllInOne.apk`. Or press **Play** with a headset linked to the PC.
-3. Point at a panel and press the trigger or pinch, or touch it with the index finger of a tracked hand. **Start solo** works without a key. Settings, permissions, and troubleshooting: [docs/VR_SETUP.md](docs/VR_SETUP.md).
+1. Create an app at [normcore.io](https://normcore.io) and copy its key.
+2. Select `Assets/Normal/Resources/NormcoreAppSettings.asset` and paste the key into *App Key* (the Inspector hides it until you click the eye button). Keep it out of git:
 
-### Rooms with other people
+   ```sh
+   git update-index --skip-worktree Assets/Normal/Resources/NormcoreAppSettings.asset
+   ```
 
-Online rooms need a Normcore app key. Create an app at [normcore.io](https://normcore.io), paste its key into `Assets/Normal/Resources/NormcoreAppSettings.asset`, and keep it out of git:
+Every build made afterwards contains the key. **Never publish such a build.**
 
-```sh
-git update-index --skip-worktree Assets/Normal/Resources/NormcoreAppSettings.asset
-```
+### 3. Play over Link
 
-Build again. Everybody installs the same build and picks the same room number. **A build made this way contains your key: never publish it.**
+One headset on a PC, without a build.
+
+1. Install the Meta Horizon Link app (formerly Meta Quest Link) on the PC, connect the headset with a Link cable or Air Link, and in the app's settings, under *OpenXR Runtime*, set Meta Horizon Link as active.
+2. Open `Assets/For Demo/Scenes/AllInOne.unity`.
+3. With Link running and the headset on, press **Play**. If the headset does not show the scene within 8 s, the scene continues on the desktop until you stop it; then press **Play** again. If the headset stays dark, open *Project Settings > XR Plug-in Management* once and press **Play** again.
+
+### 4. Or build it onto the headsets
+
+A standalone app, one on the headset of each person in the room.
+
+1. Turn on developer mode and hand tracking on each headset. Connect it to the PC with USB and allow USB debugging inside the headset.
+2. **File > Build Settings > Android > Switch Platform**. OpenXR with Meta Quest Support and hand tracking is already set up.
+3. Run **Social Leading > All-in-One > Build Android APK**, then install the same build on each headset:
+
+   ```sh
+   adb install -r Builds/Android/TriadAllInOne.apk
+   ```
+
+   Run it in the project folder, with one headset connected at a time. `adb` comes with Unity's Android module: *Edit > Preferences > External Tools* shows the Android SDK folder, and `adb` is in its `platform-tools` subfolder.
+4. In the headset, open the library, choose *Unknown sources*, and start **Triads All-in-One**. Allow the microphone and hand tracking if the headset asks.
+
+### 5. In the headset
+
+1. Point at a panel and press the trigger or pinch, or touch it with the index finger of a tracked hand. Choose an avatar, a role, and free play or a full session.
+2. Alone: press **Start solo**. Two simulated partners take the other seats.
+3. Together: everybody picks the same room number. An operator can join from the same app and step a session for the room.
+4. In the room, the **Menu** button on the bar, the menu or **Y** button of the left controller, or the menu gesture of the left hand (palm toward your face, then pinch) opens the menu. In free play the menu also holds the movement link.
+
+Settings, permissions, Quest 3, and troubleshooting: [docs/VR_SETUP.md](docs/VR_SETUP.md).
+
+### Optional: on a desktop, without a headset
+
+For a first look, or to work on the project without a headset. No headset, network, or account is needed.
+
+1. Open `Assets/For Demo/Scenes/AllInOne.unity` and press **Play** with no headset connected. The Console may show OpenXR messages; after a few seconds the scene continues on the desktop.
+2. Go through the start panel with the mouse: on the page **Role** choose Follower, on the last page press **Start solo**.
+3. Press **Tab** for the menu and set the simulated Leader to **Raise**. Press **V** to see yourself from behind: your idle hands rise part of the way with the Leader's. **F1** to **F5** switch the topology and **L** opens the link panel; the key list on the screen shows the rest (**H** hides it).
+
+`Assets/For Demo/Scenes/DesktopDemo.unity` is a smaller demo of the links alone: three simulated users and a topology panel (keys 1 to 5). **Social Leading > All-in-One > Build Windows Player** makes a Windows program of the All-in-One scene, for a headset over Link or for mouse and keyboard.
 
 ## How it works
 

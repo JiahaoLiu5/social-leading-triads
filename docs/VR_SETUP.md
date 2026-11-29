@@ -38,7 +38,7 @@ Keep *Active Input Handling* at *Both*: the monitor, the desktop demo, and the e
 Solo mode needs no key. For online rooms:
 
 1. Select `Assets/Normal/Resources/NormcoreAppSettings.asset`.
-2. Paste the key into *Normcore App Key*. Leave the matcher URL as it is.
+2. Paste the key into *App Key*. The Inspector hides it until you click the eye button. Leave the matcher URL as it is.
 3. Tell git to ignore your local change, so that the key is never committed:
 
    ```sh
